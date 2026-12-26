@@ -5,7 +5,56 @@
 **Note:** All names, menu items, prices, reviews and phone numbers are sample/demo content, clearly labelled on the site. Sample number: 0300-1234567.
 **Credit:** Demo website by Muhammad Ali — Web Developer
 
-## Features
+## REDESIGN 2026-12-26 — "real website" version (user ne purana design reject kiya tha)
+
+Purana design mukammal replace: ab ye ek asal premium restaurant website jaisi lagti hai —
+bari real food photo hero, floating glass cards, marquee offers, category photo cards,
+har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Display + Manrope).
+
+### Skill packs se liye gaye ideas (repo code copy/run NAHI kiya, sirf techniques)
+- **MengTo 3D Web Skills** (`glass-dark-ui`, `marquee-loop`, `animation-on-scroll`, `beautiful-shadows`):
+  dark glassmorphism floating cards (rating/delivery/chef-special) with backdrop blur + gradient borders,
+  seamless duplicated offers marquee (hover par pause, reduced-motion safe),
+  IntersectionObserver scroll-reveal, layered neutral elevation shadows cards/hero par.
+- **Agami Design Skills** (`agami-ui`, `agami-motion`, `agami-3d`): consumer "Persuade" surface vivid energy par,
+  ek clear point of view (dark charcoal + amber + cream editorial), har state handled
+  (empty cart/orders/reservations, no-results, inline form errors), motion jo samjhaye —
+  hero parallax/tilt, animated counters, page transitions; reduced-motion fallback.
+- **Oil UI**: ek design north-star — "asli zaiqa, mehfil wala mahaul" — composition, type, colour,
+  photos sab usi taraf; jo element contribute na kare woh hata diya; restraint ke saath ek strong hero moment.
+- **UI/UX Pro Max**: design tokens (CSS variables), WCAG-friendly contrast (amber-on-dark, dark text on cream),
+  44px+ touch targets, mobile-first responsive (375/768/1024/1440), ek primary CTA per viewport,
+  heading hierarchy, 150–300ms hover transitions, prefers-reduced-motion.
+- **Walk-In**: pehli screen visitor ko jagah ke andar le jaye — full-bleed real restaurant photo hero,
+  layered depth (photo → gradient → glass cards), scroll par parallax; aakhir mein real action
+  (menu order / table reservation / WhatsApp), sample cheezein clearly labelled.
+- **Marketing Skills** (`cro`, `copywriting`): 5-second value proposition ("Asli Zaiqa, Har Bite Mein"),
+  ek primary conversion goal (order), benefit-first copy customer ki zuban (Roman Urdu) mein,
+  trust signals (free delivery threshold, payment options, sample-labelled reviews), friction kam —
+  WhatsApp order ek click, checkout sirf zaroori fields.
+- **Immersive 3D Website**: spectacle + readability dono — deepest 3D hero mein (tilt/parallax/glass),
+  menu listing pretty dimensional lekin dish naam/prices bare aur saaf parhne wale, kabhi rotated nahi;
+  sample naam/prices/number labelled; tez load (lazy images, sized Unsplash widths, koi heavy library nahi).
+
+### Naya design — kya kya hai
+- Layered hero: bari real restaurant/food photo background + parallax scroll + mouse tilt,
+  floating glass cards (4.9★ sample rating, 30–45 min delivery, chef special with photo),
+  animated gradient headline, 3D press buttons, trust points.
+- Offers marquee, 4 category photo cards (click → menu usi category par khulta hai),
+  signature dishes, animated stats counters, why-us glass cards, about collage with floating badge,
+  sample testimonials, FAQ accordion, photo CTA band.
+- Har dish ki APNI asal Unsplash photo (12 dishes, 12 alag photo IDs — karahi/biryani/nashta/tikka/
+  platter/malai-boti/chow-mein/fried-rice/manchurian/burger/pizza/fries), alt text, lazy loading,
+  `onerror` fallback photo — illustrated placeholder koi nahi.
+- 3D dish cards: pointer tilt, hover photo zoom, price badge photo par, naam/price hamesha readable.
+- Pages: Home / About / Menu / Gallery / Reservation (hash routing, direct link se page khulta hai).
+- Features: menu filter + live search, full cart drawer (quantity +/−, remove, clear, subtotal,
+  delivery Rs 150 / Rs 1,500+ FREE, total, localStorage), WhatsApp order poori cart ke saath,
+  checkout order save + "Mere Orders", table reservation + cancel ("Meri Reservations"),
+  FAQ, sample testimonials, floating WhatsApp/call (0300-1234567 sample), gallery lightbox
+  (prev/next/Esc/arrow keys), cookie banner, toast notifications. `href="#"` zero — har button kaam karta hai.
+
+## Features (pehle se mojood, redesign mein barqarar)
 
 ### Design (3D, premium)
 - Premium dark/amber colour scheme with layered-gradient hero banner and mouse tilt/parallax (3D depth: photo, floating price card, badge)
@@ -46,3 +95,33 @@ For a real client, the production version will include:
 - **Database** — orders, customers, menu items and reservations stored server-side with backups
 - **Secrets stay private** — API keys, database credentials and payment secrets live only in a server-side `.env` file that is **never** committed to a public repo (`.env` stays in `.gitignore`); the public repository contains no secrets
 - Real restaurant name, menu, prices, photos, WhatsApp number and payment details (Easypaisa/JazzCash) replace all sample content
+
+## HAR WEBSITE CHECKLIST (19 items) — status 2026-12-26
+
+Implemented in this folder (not yet published by this task):
+
+- [x] 1. `sitemap.xml` + `robots.txt` — sitemap lists home, `privacy.html`, `terms.html` (absolute URLs, lastmod 2026-12-26); robots allows all and points to the sitemap
+- [x] 2. Privacy Policy page — `privacy.html` (order/reservation data, cookies/localStorage, sample note)
+- [x] 3. Terms and Conditions page — `terms.html` (sample order/delivery/reservation terms)
+- [x] 4. Cookie consent banner — Accept/Decline, choice saved in `localStorage` (`zaiqa_cookie_consent_v1`), banner does not reappear, Privacy Policy link included
+- [x] 5. Secrets hidden — secrets scan done: no password/API key/token in any file; `.env` (real client) stays private and is never committed
+- [x] 6. Social preview image — `og-image.svg` (1200×630, name + "Menu, Order & Reservation"), Open Graph + Twitter `summary_large_image` tags with absolute image URL
+- [ ] 7. Force HTTPS — **publish step:** GitHub repo → Settings → Pages → tick **Enforce HTTPS** after publishing (cannot be set from code; verify live after publish)
+- [x] 8. Mobile responsive — mobile / tablet / laptop layouts, hamburger menu, sticky header with `scroll-margin-top: 90px`
+- [x] 9. Meta title + meta description on every page (home, privacy, terms, 404) + canonical URLs
+- [x] 10. Custom 404 page — `404.html` with working Home button (`/restaurant-demo/`)
+- [x] 11. Image alt text on every image (static, dish cards, cart thumbs, gallery, lightbox)
+- [x] 12. Compressed images — Unsplash `auto=format&fit=crop&q=75` with sized widths; `loading="lazy"` everywhere except hero (`loading="eager"` + `fetchpriority="high"`)
+- [x] 13. Fast page load — lazy images, sized image widths, no heavy libraries, single-file home page
+- [x] 14. Colour contrast — muted/eyebrow/green text darkened for readable contrast on light backgrounds; amber-on-dark kept high contrast
+- [x] 15. Favicon — `favicon.svg` ("ZH" dark/amber) linked on every page
+- [x] 16. No broken/dead links — zero `href="#"`; footer Privacy/Terms links; all internal links checked
+- [x] 17. Form validation — name/phone/address/date/time/guests/payment validated in JS + HTML attributes, inline errors
+- [x] 18. Spam protection — honeypot hidden field `website_hp` in checkout + reservation forms; JS silently blocks submissions when filled
+- [x] 19. Analytics — placeholder comment only in `index.html`; **no fake ID**. Real client site: add the client's own Google Analytics 4 measurement ID (and allow Google Tag Manager / Analytics in the CSP)
+
+### Publish notes
+
+- **Force HTTPS:** after pushing to GitHub Pages, open repo **Settings → Pages** and enable **Enforce HTTPS**, then verify the live site loads over `https://`.
+- **Analytics:** demo has no Analytics ID by design (placeholder comment in `index.html` head). Only add a real client's own GA4 ID on the real site — never a fake/demo ID.
+- Live base URL: https://muhammadaliprofser.github.io/restaurant-demo/
