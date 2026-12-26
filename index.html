@@ -430,6 +430,17 @@ html[data-theme="dark"] img{background:#3d2110}
 .cookie{width:min(300px,calc(100vw - 28px));max-width:300px;padding:12px 14px}
 .cookie p{font-size:.83rem}
 .c-btns{margin-top:12px}
+
+/* ===== Live-check fix 2: slim cookie strip (hero unchanged) ===== */
+.cookie{left:0;right:0;bottom:0;width:auto;max-width:none;border-radius:0;border-left:0;border-right:0;border-bottom:0;display:flex;align-items:center;gap:.9rem;padding:.45rem 1.1rem}
+.cookie h4{flex:none;margin:0;font-size:.92rem}
+.cookie p{flex:1;font-size:.82rem;line-height:1.35}
+.c-btns{flex:none;margin-top:0;gap:.5rem}
+.cookie .btn{padding:.42rem 1rem;min-height:36px;font-size:.85rem}
+@media(max-width:620px){
+  .cookie{flex-wrap:wrap;gap:.45rem .7rem;padding:.5rem .8rem}
+  .cookie p{flex:1 1 calc(100% - 110px);font-size:.78rem}
+}
 </style>
 </head>
 <body>
@@ -703,13 +714,13 @@ html[data-theme="dark"] img{background:#3d2110}
 "use strict";
 var $=function(id){return document.getElementById(id)};
 var FALLBACK="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=75";
-function imgUrl(id,w){if(/^https?:\/\//.test(id))return id;return "https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+(w||800)+"&q=75"}
+function imgUrl(id,w){if(id.indexOf("http")===0)return id;return "https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+(w||800)+"&q=75"}
 function rs(n){return "Rs "+Number(n).toLocaleString("en-PK")}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 var DISHES=[
 {id:"karahi",name:"Chicken Karahi (Half)",price:1450,cat:"traditional",catLabel:"Traditional",tag:"Chef Special",featured:true,img:"photo-1585937421612-70a008356fbe",alt:"Chicken karahi cooked in pure ghee with green chillies and ginger",desc:"Karahi cooked in pure ghee with fresh tomatoes, green chillies and ginger. Perfect with naan."},
 {id:"biryani",name:"Chicken Biryani",price:380,cat:"traditional",catLabel:"Traditional",tag:"Most Loved",featured:true,img:"photo-1563379091339-03b21ab4a4f8",alt:"Plate of Sindhi chicken biryani with raita",desc:"Sindhi-style dum biryani with potato, served with complimentary raita and salad."},
-{id:"halwapuri",name:"Halwa Puri Breakfast",price:350,cat:"traditional",catLabel:"Traditional",tag:"Sunday Special",featured:false,img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Halva_Poori.JPG/800px-Halva_Poori.JPG",alt:"Halwa puri breakfast with semolina halwa, chickpeas and hot puris",desc:"Halwa, chickpeas, potato bhujia and 2 hot puris — a classic Sunday breakfast."},
+{id:"halwapuri",name:"Halwa Puri Breakfast",price:350,cat:"traditional",catLabel:"Traditional",tag:"Sunday Special",featured:false,img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Halva_Poori.JPG/960px-Halva_Poori.JPG",alt:"Halwa puri breakfast with semolina halwa, chickpeas and hot puris",desc:"Halwa, chickpeas, potato bhujia and 2 hot puris — a classic Sunday breakfast."},
 {id:"tikka",name:"Chicken Tikka (Leg)",price:420,cat:"bbq",catLabel:"BBQ",tag:"Charcoal Grill",featured:true,img:"photo-1599487488170-d11ec9c172f0",alt:"Chicken tikka grilling over charcoal",desc:"Marinated overnight and grilled over charcoal, served with mint chutney and onion."},
 {id:"platter",name:"BBQ Platter (4 Persons)",price:3999,cat:"bbq",catLabel:"BBQ",tag:"Family Pack",featured:true,img:"photo-1555939594-58d7cb561ad1",alt:"BBQ platter with seekh kebabs and tikka",desc:"Tikka, seekh kebabs, malai boti, wings, naan and drinks — made for the whole family."},
 {id:"malaiboti",name:"Chicken Malai Boti (8 pc)",price:850,cat:"bbq",catLabel:"BBQ",tag:"Creamy",featured:false,img:"photo-1544025162-d76694265947",alt:"Grilled malai boti served on a plate",desc:"Tender, juicy boti in a cream and cheese marinade that melts in your mouth."},
