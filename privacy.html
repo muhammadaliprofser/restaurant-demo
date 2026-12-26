@@ -17,75 +17,108 @@
 <meta name="twitter:title" content="Privacy Policy | Zaiqa House Restaurant (Demo)">
 <meta name="twitter:description" content="Privacy Policy for Zaiqa House Restaurant demo website: order and reservation data, cookies and local storage. Sample policy for demonstration.">
 <meta name="twitter:image" content="https://muhammadaliprofser.github.io/restaurant-demo/og-image.svg">
-<meta name="theme-color" content="#1c1410">
+<meta name="theme-color" content="#2b170b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<script>try{var savedTheme=localStorage.getItem("zaiqa_theme_v1");if(savedTheme==="dark"||savedTheme==="light"){document.documentElement.dataset.theme=savedTheme}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.dataset.theme="dark"}else{document.documentElement.dataset.theme="light"}}catch(e){document.documentElement.dataset.theme="light"}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#2b1d14;background:#fffaf3;line-height:1.7}
-a{color:#8a5200;font-weight:700}
-.demo-bar{background:linear-gradient(90deg,#f5a301,#ffcf5c,#f5a301);color:#3a2600;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
-header{background:rgba(24,16,11,.97);color:#fff;padding:.85rem 0}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#3d2110;background:#fff8ec;line-height:1.7}
+a{color:#96500a;font-weight:700}
+.demo-bar{background:#f7ead2;color:#6b4a2f;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
+header{background:rgba(43,23,11,.97);color:#fff;padding:.85rem 0;border-bottom:1px solid rgba(217,164,65,.5)}
 .wrap{width:min(860px,92%);margin-inline:auto}
 .logo{display:inline-flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
-.logo-mark{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe29a,#f5a301 52%,#e2483d);display:grid;place-items:center;color:#2b1d14;font-family:Fraunces,Georgia,serif;font-weight:900}
-.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#f5a301}
-.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(245,163,1,.5),transparent 60%),linear-gradient(140deg,#1c1410,#2b1d14 60%,#3d2415)}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:#d9a441;display:grid;place-items:center;color:#3d2110;font-family:Fraunces,Georgia,serif;font-weight:900}
+.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#d9a441}
+.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(217,164,65,.28),transparent 60%),linear-gradient(140deg,#2b170b,#3d2110 60%,#54300f)}
 .hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,5vw,3.1rem);line-height:1.12}
-.hero h1 .hl{color:#f5a301}
-.hero p{color:#ecdcc8;margin-top:.6rem}
+.hero h1 .hl{color:#efc25e}
+.hero p{color:#f0dfbe;margin-top:.6rem}
 main{padding:2.6rem 0 3.2rem}
-.card{background:linear-gradient(170deg,#fff,#fffaf1);border:1px solid #f3e2c4;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(43,29,20,.12)}
-.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#1c1410}
+.card{background:linear-gradient(170deg,#fff,#fffcf5);border:1px solid #ead9b8;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(61,33,16,.12)}
+.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#2b170b}
 .card h2:first-child{margin-top:0}
-.card p,.card li{color:#4a3828}
+.card p,.card li{color:#543a24}
 .card ul{padding-left:1.3rem;margin:.4rem 0}
-.sample-note{background:#fff1d6;border:1.5px solid #ffe0a3;color:#5f3d00;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
-.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(160deg,#ffcf5c,#f5a301 55%,#d97e00);color:#3a2600;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 7px 0 #a85e00,0 18px 30px rgba(245,163,1,.38)}
+.sample-note{background:#fbefd2;border:1.5px solid #e3c078;color:#7a3e08;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:#b45309;color:#fff;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 #6b2f08,0 16px 28px rgba(180,83,9,.38),inset 0 1px 0 rgba(243,217,139,.65);transition:transform .18s,background-color .18s,box-shadow .18s}
+.btn:hover{background:#92400e}
 .btn:hover{transform:translateY(-2px)}
-footer{background:#140d09;color:#cbb59c;padding:2rem 0;text-align:center;font-size:.92rem}
-footer a{color:#ffcf5c;margin:0 .55rem}
-.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#f5a301;line-height:1;text-shadow:0 10px 36px rgba(245,163,1,.45)}
+footer{background:#1e0f06;color:#d8be8e;padding:2rem 0;text-align:center;font-size:.92rem}
+footer a{color:#efc25e;margin:0 .55rem}
+.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#b45309;line-height:1;text-shadow:0 10px 36px rgba(180,83,9,.30)}
 @media(max-width:640px){.card{padding:1.4rem 1.15rem}.hero{padding:2.4rem 1rem}}
+
+/* light/dark theme (choice saved as zaiqa_theme_v1, shared with index) */
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.theme-toggle{width:48px;height:48px;border-radius:14px;border:1px solid rgba(217,164,65,.55);background:linear-gradient(160deg,rgba(84,48,15,.72),rgba(43,23,11,.55));color:#fff;font-size:1.15rem;cursor:pointer}
+.theme-toggle:focus-visible{outline:3px solid #efc25e;outline-offset:3px}
+html[data-theme="dark"] body{background:#1e0f06;color:#fff3d6}
+html[data-theme="dark"] .demo-bar{background:#3d2110;color:#f3d98b}
+html[data-theme="dark"] .card{background:linear-gradient(170deg,#2e1b0e,#241207);border-color:#6b4423}
+html[data-theme="dark"] .card h2{color:#fff3d6}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card li{color:#e8cf9f}
+html[data-theme="dark"] .sample-note{background:#3d2110;border-color:#d9a441;color:#f3d98b}
+html[data-theme="dark"] a{color:#efc25e}
+html[data-theme="dark"] footer{background:#160a03;color:#d8be8e}
 </style>
 </head>
 <body>
 <div class="demo-bar">Demo Website — Sample content. Your restaurant name and details will be added here.</div>
-<header><div class="wrap"><a class="logo" href="index.html" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a></div></header>
-<div class="hero"><h1>Privacy <span class="hl">Policy</span></h1><p>Zaiqa House Restaurant — aap ke data ki hifazat (sample policy)</p></div>
+<header><div class="wrap"><a class="logo" href="index.html" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a><button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Light / dark theme">🌙</button></div></header>
+<div class="hero"><h1>Privacy <span class="hl">Policy</span></h1><p>Zaiqa House Restaurant — how we protect your data (sample policy)</p></div>
 <main><div class="wrap"><div class="card">
-<p class="sample-note">⚠️ Sample / Demo Note: Yeh demo website hai — naam, menu, qeematein aur number sample hain. Yeh Privacy Policy bhi sample hai; asal restaurant ki policy us ke real naam aur details ke saath yahan lagegi.</p>
-<h2>1. Hum kaun hain</h2>
-<p>Zaiqa House Restaurant (demo) — 78 Food Street, Lahore (sample address), phone 0300-1234567 (sample number). Is website se aap menu dekh sakte hain, cart bana kar order kar sakte hain aur table reserve kar sakte hain.</p>
-<h2>2. Order aur reservation par hum kya data lete hain</h2>
+<p class="sample-note">⚠️ Sample / Demo Note: This is a demo website — the name, menu, prices and phone number are samples. This Privacy Policy is also a sample; the real restaurant's policy will appear here with its actual name and details.</p>
+<h2>1. Who we are</h2>
+<p>Zaiqa House Restaurant (demo) — 78 Food Street, Lahore (sample address), phone 0300-1234567 (sample number). On this website you can browse the menu, build a cart and place an order, and reserve a table.</p>
+<h2>2. Data we collect for orders and reservations</h2>
 <ul>
-<li><b>Order data:</b> aap ka naam, mobile / WhatsApp number, delivery address, order ki items, total aur payment method (Cash on Delivery / Easypaisa / JazzCash — sample).</li>
-<li><b>Reservation data:</b> naam, mobile number, date, time, mehmanon ki tadaad aur special request (masalan birthday ya window seat).</li>
-<li><b>Cart data:</b> cart mein add ki gayi dishes, taake page reload par bhi cart mehfooz rahe.</li>
+<li><b>Order data:</b> your name, mobile / WhatsApp number, delivery address, the items in your order, the total and your payment method (Cash on Delivery / Easypaisa / JazzCash — sample).</li>
+<li><b>Reservation data:</b> your name, mobile number, date, time, number of guests and any special request (for example, a birthday or a window seat).</li>
+<li><b>Cart data:</b> the dishes added to your cart, so your cart is preserved if the page is reloaded.</li>
 </ul>
-<h2>3. Data kahan save hota hai (demo)</h2>
-<p>Is demo mein cart, orders aur reservations sirf aap ke apne browser ke <b>localStorage</b> mein save hote hain — koi server ya database nahi hai, aur data humein nahi bheja jata. WhatsApp order button aap ko WhatsApp par le jata hai jahan order ka message aap khud bhejte hain. Asal client website mein yeh data restaurant ke secure admin panel / database mein jayega.</p>
-<h2>4. Cookies aur local storage</h2>
-<p>Website cookies / local storage sirf cart, orders, reservations aur aap ki cookie-consent choice yaad rakhne ke liye istemal karti hai. Cookie banner par Accept ya Decline dabane se aap ki choice save ho jati hai aur banner dobara nahi aata. Aap browser settings se kabhi bhi yeh data delete kar sakte hain.</p>
-<h2>5. Data ka istemal</h2>
+<h2>3. Where your data is stored (demo)</h2>
+<p>In this demo, your cart, orders and reservations are saved only in your own browser's <b>localStorage</b> — there is no server or database, and no data is sent to us. The WhatsApp order button takes you to WhatsApp, where you send the order message yourself. On the real client website, this data will go to the restaurant's secure admin panel and database.</p>
+<h2>4. Cookies and local storage</h2>
+<p>The website uses cookies / local storage only to remember your cart, orders, reservations and cookie-consent choice. Choosing Accept or Decline on the cookie banner saves your choice so the banner does not appear again. You can delete this data at any time in your browser settings.</p>
+<h2>5. How we use your data</h2>
 <ul>
-<li>Order tayyar aur deliver karne, aur delivery ke liye aap se rabta karne ke liye.</li>
-<li>Table reservation confirm karne ke liye.</li>
-<li>Hum aap ka data kisi third party ko <b>bechte nahi</b> hain aur spam messages nahi bhejte.</li>
+<li>To prepare and deliver your order, and to contact you about delivery.</li>
+<li>To confirm your table reservation.</li>
+<li>We <b>never sell</b> your data to any third party, and we do not send spam messages.</li>
 </ul>
-<h2>6. Aap ke rights</h2>
-<p>Aap apna data dekhne, theek karwane ya delete karwane ke liye restaurant se rabta kar sakte hain (sample number: 0300-1234567). Demo mein “Mere Orders” aur “Meri Reservations” se aap apna browser data khud bhi clear kar sakte hain.</p>
-<h2>7. Bachay</h2>
-<p>Yeh website aam customers ke liye hai; hum jaan boojh kar bachon ka personal data collect nahi karte.</p>
-<h2>8. Policy mein tabdeeli</h2>
-<p>Policy update ho to nayi tareekh is page par likh di jayegi. Aakhri update: 26 December 2026 (sample).</p>
-<p style="margin-top:1.8rem"><a class="btn" href="index.html">← Home par Wapas</a></p>
+<h2>6. Your rights</h2>
+<p>You may contact the restaurant to view, correct or delete your data (sample number: 0300-1234567). In this demo, you can also clear your browser data yourself from “My Orders” and “My Reservations”.</p>
+<h2>7. Children</h2>
+<p>This website is intended for general customers; we do not knowingly collect personal data from children.</p>
+<h2>8. Changes to this policy</h2>
+<p>If this policy is updated, the new date will be shown on this page. Last updated: 26 December 2026 (sample).</p>
+<p style="margin-top:1.8rem"><a class="btn" href="index.html">← Back to Home</a></p>
 </div></div></main>
 <footer><div class="wrap">
 <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms and Conditions</a></p>
 <p style="margin-top:.7rem">© <span id="year">2026</span> Zaiqa House Restaurant (Demo — sample content) · Demo website by Muhammad Ali — Web Developer</p>
 </div></footer>
-<script>document.getElementById('year').textContent=String(new Date().getFullYear());</script>
+<script>
+document.getElementById('year').textContent=String(new Date().getFullYear());
+(function(){
+ var btn=document.getElementById('themeToggle');
+ function sync(){
+  var dark=document.documentElement.dataset.theme==='dark';
+  btn.textContent=dark?'☀️':'🌙';
+  btn.setAttribute('aria-pressed',dark?'true':'false');
+  btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ }
+ btn.addEventListener('click',function(){
+  var next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem('zaiqa_theme_v1',next)}catch(e){}
+  sync();
+ });
+ sync();
+})();
+</script>
 </body>
 </html>

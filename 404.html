@@ -17,54 +17,87 @@
 <meta name="twitter:title" content="Page Not Found (404) | Zaiqa House Restaurant (Demo)">
 <meta name="twitter:description" content="The page you are looking for was not found on the Zaiqa House Restaurant demo website. Go back to the home page to see the menu and order.">
 <meta name="twitter:image" content="https://muhammadaliprofser.github.io/restaurant-demo/og-image.svg">
-<meta name="theme-color" content="#1c1410">
+<meta name="theme-color" content="#2b170b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<script>try{var savedTheme=localStorage.getItem("zaiqa_theme_v1");if(savedTheme==="dark"||savedTheme==="light"){document.documentElement.dataset.theme=savedTheme}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.dataset.theme="dark"}else{document.documentElement.dataset.theme="light"}}catch(e){document.documentElement.dataset.theme="light"}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#2b1d14;background:#fffaf3;line-height:1.7}
-a{color:#8a5200;font-weight:700}
-.demo-bar{background:linear-gradient(90deg,#f5a301,#ffcf5c,#f5a301);color:#3a2600;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
-header{background:rgba(24,16,11,.97);color:#fff;padding:.85rem 0}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#3d2110;background:#fff8ec;line-height:1.7}
+a{color:#96500a;font-weight:700}
+.demo-bar{background:#f7ead2;color:#6b4a2f;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
+header{background:rgba(43,23,11,.97);color:#fff;padding:.85rem 0;border-bottom:1px solid rgba(217,164,65,.5)}
 .wrap{width:min(860px,92%);margin-inline:auto}
 .logo{display:inline-flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
-.logo-mark{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe29a,#f5a301 52%,#e2483d);display:grid;place-items:center;color:#2b1d14;font-family:Fraunces,Georgia,serif;font-weight:900}
-.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#f5a301}
-.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(245,163,1,.5),transparent 60%),linear-gradient(140deg,#1c1410,#2b1d14 60%,#3d2415)}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:#d9a441;display:grid;place-items:center;color:#3d2110;font-family:Fraunces,Georgia,serif;font-weight:900}
+.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#d9a441}
+.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(217,164,65,.28),transparent 60%),linear-gradient(140deg,#2b170b,#3d2110 60%,#54300f)}
 .hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,5vw,3.1rem);line-height:1.12}
-.hero h1 .hl{color:#f5a301}
-.hero p{color:#ecdcc8;margin-top:.6rem}
+.hero h1 .hl{color:#efc25e}
+.hero p{color:#f0dfbe;margin-top:.6rem}
 main{padding:2.6rem 0 3.2rem}
-.card{background:linear-gradient(170deg,#fff,#fffaf1);border:1px solid #f3e2c4;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(43,29,20,.12)}
-.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#1c1410}
+.card{background:linear-gradient(170deg,#fff,#fffcf5);border:1px solid #ead9b8;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(61,33,16,.12)}
+.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#2b170b}
 .card h2:first-child{margin-top:0}
-.card p,.card li{color:#4a3828}
+.card p,.card li{color:#543a24}
 .card ul{padding-left:1.3rem;margin:.4rem 0}
-.sample-note{background:#fff1d6;border:1.5px solid #ffe0a3;color:#5f3d00;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
-.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(160deg,#ffcf5c,#f5a301 55%,#d97e00);color:#3a2600;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 7px 0 #a85e00,0 18px 30px rgba(245,163,1,.38)}
+.sample-note{background:#fbefd2;border:1.5px solid #e3c078;color:#7a3e08;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:#b45309;color:#fff;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 #6b2f08,0 16px 28px rgba(180,83,9,.38),inset 0 1px 0 rgba(243,217,139,.65);transition:transform .18s,background-color .18s,box-shadow .18s}
+.btn:hover{background:#92400e}
 .btn:hover{transform:translateY(-2px)}
-footer{background:#140d09;color:#cbb59c;padding:2rem 0;text-align:center;font-size:.92rem}
-footer a{color:#ffcf5c;margin:0 .55rem}
-.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#f5a301;line-height:1;text-shadow:0 10px 36px rgba(245,163,1,.45)}
+footer{background:#1e0f06;color:#d8be8e;padding:2rem 0;text-align:center;font-size:.92rem}
+footer a{color:#efc25e;margin:0 .55rem}
+.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#b45309;line-height:1;text-shadow:0 10px 36px rgba(180,83,9,.30)}
 @media(max-width:640px){.card{padding:1.4rem 1.15rem}.hero{padding:2.4rem 1rem}}
+
+/* light/dark theme (choice saved as zaiqa_theme_v1, shared with index) */
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.theme-toggle{width:48px;height:48px;border-radius:14px;border:1px solid rgba(217,164,65,.55);background:linear-gradient(160deg,rgba(84,48,15,.72),rgba(43,23,11,.55));color:#fff;font-size:1.15rem;cursor:pointer}
+.theme-toggle:focus-visible{outline:3px solid #efc25e;outline-offset:3px}
+html[data-theme="dark"] body{background:#1e0f06;color:#fff3d6}
+html[data-theme="dark"] .demo-bar{background:#3d2110;color:#f3d98b}
+html[data-theme="dark"] .card{background:linear-gradient(170deg,#2e1b0e,#241207);border-color:#6b4423}
+html[data-theme="dark"] .card h2{color:#fff3d6}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card li{color:#e8cf9f}
+html[data-theme="dark"] .sample-note{background:#3d2110;border-color:#d9a441;color:#f3d98b}
+html[data-theme="dark"] a{color:#efc25e}
+html[data-theme="dark"] footer{background:#160a03;color:#d8be8e}
 </style>
 </head>
 <body>
 <div class="demo-bar">Demo Website — Sample content. Your restaurant name and details will be added here.</div>
-<header><div class="wrap"><a class="logo" href="/restaurant-demo/" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a></div></header>
+<header><div class="wrap"><a class="logo" href="/restaurant-demo/" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a><button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Light / dark theme">🌙</button></div></header>
 <div class="hero"><h1>Page <span class="hl">Not Found</span></h1><p>Zaiqa House Restaurant (Demo)</p></div>
 <main><div class="wrap"><div class="card" style="text-align:center">
 <div class="big404" aria-hidden="true">404</div>
-<h2 style="margin-top:.4rem">Oops! Yeh page nahi mila 🍽️</h2>
-<p>Jo page aap dhoond rahe hain woh yahan nahi hai — shayad link purana hai ya address ghalat likha gaya hai. Fikar na karein, menu aur order home page par maujood hai.</p>
-<p style="margin-top:1.8rem"><a class="btn" href="/restaurant-demo/">🏠 Home par Wapas Jayein</a></p>
-<p style="margin-top:1.2rem"><a href="/restaurant-demo/#menu">Menu dekhein</a> · <a href="/restaurant-demo/#reservation">Table book karein</a></p>
+<h2 style="margin-top:.4rem">Oops! This page could not be found 🍽️</h2>
+<p>The page you are looking for is not here — the link may be out of date, or the address may have been typed incorrectly. Not to worry: our menu and online ordering are waiting for you on the home page.</p>
+<p style="margin-top:1.8rem"><a class="btn" href="/restaurant-demo/">🏠 Back to Home</a></p>
+<p style="margin-top:1.2rem"><a href="/restaurant-demo/#menu">View the Menu</a> · <a href="/restaurant-demo/#reservation">Book a Table</a></p>
 </div></div></main>
 <footer><div class="wrap">
 <p><a href="/restaurant-demo/">Home</a> · <a href="/restaurant-demo/privacy.html">Privacy Policy</a> · <a href="/restaurant-demo/terms.html">Terms and Conditions</a></p>
 <p style="margin-top:.7rem">© <span id="year">2026</span> Zaiqa House Restaurant (Demo — sample content) · Demo website by Muhammad Ali — Web Developer</p>
 </div></footer>
-<script>document.getElementById('year').textContent=String(new Date().getFullYear());</script>
+<script>
+document.getElementById('year').textContent=String(new Date().getFullYear());
+(function(){
+ var btn=document.getElementById('themeToggle');
+ function sync(){
+  var dark=document.documentElement.dataset.theme==='dark';
+  btn.textContent=dark?'☀️':'🌙';
+  btn.setAttribute('aria-pressed',dark?'true':'false');
+  btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ }
+ btn.addEventListener('click',function(){
+  var next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem('zaiqa_theme_v1',next)}catch(e){}
+  sync();
+ });
+ sync();
+})();
+</script>
 </body>
 </html>

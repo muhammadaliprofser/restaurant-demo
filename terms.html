@@ -17,79 +17,112 @@
 <meta name="twitter:title" content="Terms and Conditions | Zaiqa House Restaurant (Demo)">
 <meta name="twitter:description" content="Terms and Conditions for Zaiqa House Restaurant demo website: sample order, delivery and table reservation terms.">
 <meta name="twitter:image" content="https://muhammadaliprofser.github.io/restaurant-demo/og-image.svg">
-<meta name="theme-color" content="#1c1410">
+<meta name="theme-color" content="#2b170b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<script>try{var savedTheme=localStorage.getItem("zaiqa_theme_v1");if(savedTheme==="dark"||savedTheme==="light"){document.documentElement.dataset.theme=savedTheme}else if(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.dataset.theme="dark"}else{document.documentElement.dataset.theme="light"}}catch(e){document.documentElement.dataset.theme="light"}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#2b1d14;background:#fffaf3;line-height:1.7}
-a{color:#8a5200;font-weight:700}
-.demo-bar{background:linear-gradient(90deg,#f5a301,#ffcf5c,#f5a301);color:#3a2600;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
-header{background:rgba(24,16,11,.97);color:#fff;padding:.85rem 0}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;color:#3d2110;background:#fff8ec;line-height:1.7}
+a{color:#96500a;font-weight:700}
+.demo-bar{background:#f7ead2;color:#6b4a2f;text-align:center;font-size:.82rem;font-weight:800;padding:.5rem 1rem}
+header{background:rgba(43,23,11,.97);color:#fff;padding:.85rem 0;border-bottom:1px solid rgba(217,164,65,.5)}
 .wrap{width:min(860px,92%);margin-inline:auto}
 .logo{display:inline-flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
-.logo-mark{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ffe29a,#f5a301 52%,#e2483d);display:grid;place-items:center;color:#2b1d14;font-family:Fraunces,Georgia,serif;font-weight:900}
-.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#f5a301}
-.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(245,163,1,.5),transparent 60%),linear-gradient(140deg,#1c1410,#2b1d14 60%,#3d2415)}
+.logo-mark{width:46px;height:46px;border-radius:50%;background:#d9a441;display:grid;place-items:center;color:#3d2110;font-family:Fraunces,Georgia,serif;font-weight:900}
+.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:#d9a441}
+.hero{color:#fff;text-align:center;padding:3.2rem 1rem;background:radial-gradient(700px 380px at 90% -20%,rgba(217,164,65,.28),transparent 60%),linear-gradient(140deg,#2b170b,#3d2110 60%,#54300f)}
 .hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,5vw,3.1rem);line-height:1.12}
-.hero h1 .hl{color:#f5a301}
-.hero p{color:#ecdcc8;margin-top:.6rem}
+.hero h1 .hl{color:#efc25e}
+.hero p{color:#f0dfbe;margin-top:.6rem}
 main{padding:2.6rem 0 3.2rem}
-.card{background:linear-gradient(170deg,#fff,#fffaf1);border:1px solid #f3e2c4;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(43,29,20,.12)}
-.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#1c1410}
+.card{background:linear-gradient(170deg,#fff,#fffcf5);border:1px solid #ead9b8;border-radius:22px;padding:2rem;box-shadow:0 14px 34px rgba(61,33,16,.12)}
+.card h2{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:1.6rem 0 .45rem;color:#2b170b}
 .card h2:first-child{margin-top:0}
-.card p,.card li{color:#4a3828}
+.card p,.card li{color:#543a24}
 .card ul{padding-left:1.3rem;margin:.4rem 0}
-.sample-note{background:#fff1d6;border:1.5px solid #ffe0a3;color:#5f3d00;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
-.btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(160deg,#ffcf5c,#f5a301 55%,#d97e00);color:#3a2600;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 7px 0 #a85e00,0 18px 30px rgba(245,163,1,.38)}
+.sample-note{background:#fbefd2;border:1.5px solid #e3c078;color:#7a3e08;border-radius:14px;padding:1rem 1.15rem;font-weight:700;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:#b45309;color:#fff;font-weight:800;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;box-shadow:0 6px 0 #6b2f08,0 16px 28px rgba(180,83,9,.38),inset 0 1px 0 rgba(243,217,139,.65);transition:transform .18s,background-color .18s,box-shadow .18s}
+.btn:hover{background:#92400e}
 .btn:hover{transform:translateY(-2px)}
-footer{background:#140d09;color:#cbb59c;padding:2rem 0;text-align:center;font-size:.92rem}
-footer a{color:#ffcf5c;margin:0 .55rem}
-.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#f5a301;line-height:1;text-shadow:0 10px 36px rgba(245,163,1,.45)}
+footer{background:#1e0f06;color:#d8be8e;padding:2rem 0;text-align:center;font-size:.92rem}
+footer a{color:#efc25e;margin:0 .55rem}
+.big404{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);font-weight:900;color:#b45309;line-height:1;text-shadow:0 10px 36px rgba(180,83,9,.30)}
 @media(max-width:640px){.card{padding:1.4rem 1.15rem}.hero{padding:2.4rem 1rem}}
+
+/* light/dark theme (choice saved as zaiqa_theme_v1, shared with index) */
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.theme-toggle{width:48px;height:48px;border-radius:14px;border:1px solid rgba(217,164,65,.55);background:linear-gradient(160deg,rgba(84,48,15,.72),rgba(43,23,11,.55));color:#fff;font-size:1.15rem;cursor:pointer}
+.theme-toggle:focus-visible{outline:3px solid #efc25e;outline-offset:3px}
+html[data-theme="dark"] body{background:#1e0f06;color:#fff3d6}
+html[data-theme="dark"] .demo-bar{background:#3d2110;color:#f3d98b}
+html[data-theme="dark"] .card{background:linear-gradient(170deg,#2e1b0e,#241207);border-color:#6b4423}
+html[data-theme="dark"] .card h2{color:#fff3d6}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card li{color:#e8cf9f}
+html[data-theme="dark"] .sample-note{background:#3d2110;border-color:#d9a441;color:#f3d98b}
+html[data-theme="dark"] a{color:#efc25e}
+html[data-theme="dark"] footer{background:#160a03;color:#d8be8e}
 </style>
 </head>
 <body>
 <div class="demo-bar">Demo Website — Sample content. Your restaurant name and details will be added here.</div>
-<header><div class="wrap"><a class="logo" href="index.html" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a></div></header>
-<div class="hero"><h1>Terms &amp; <span class="hl">Conditions</span></h1><p>Zaiqa House Restaurant — order, delivery aur reservation ki sample terms</p></div>
+<header><div class="wrap"><a class="logo" href="index.html" aria-label="Zaiqa House Restaurant — Home"><span class="logo-mark" aria-hidden="true">ZH</span><span>Zaiqa House<small>Restaurant &amp; BBQ</small></span></a><button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Light / dark theme">🌙</button></div></header>
+<div class="hero"><h1>Terms &amp; <span class="hl">Conditions</span></h1><p>Zaiqa House Restaurant — sample terms for orders, delivery and reservations</p></div>
 <main><div class="wrap"><div class="card">
-<p class="sample-note">⚠️ Sample / Demo Note: Yeh demo website hai — naam, menu, qeematein aur number sample hain. Yeh Terms bhi sample hain; asal restaurant ki terms us ke real naam, charges aur policies ke saath yahan lagengi.</p>
-<h2>1. Website ka istemal</h2>
-<p>Zaiqa House Restaurant (demo) ki website menu dekhne, online order karne aur table reserve karne ke liye hai. Website istemal karke aap in sample terms se ittefaq karte hain.</p>
-<h2>2. Menu aur qeematein (sample)</h2>
+<p class="sample-note">⚠️ Sample / Demo Note: This is a demo website — the name, menu, prices and phone number are samples. These Terms are also a sample; the real restaurant's terms will appear here with its actual name, charges and policies.</p>
+<h2>1. Using this website</h2>
+<p>The Zaiqa House Restaurant (demo) website lets you browse the menu, order online and reserve a table. By using the website, you agree to these sample terms.</p>
+<h2>2. Menu and prices (sample)</h2>
 <ul>
-<li>Tamam dishes aur qeematein <b>sample</b> hain; asal website par restaurant ka real menu aur real prices hongi.</li>
-<li>Qeematein Pakistani Rupees (PKR) mein hain. Restaurant qeematein kisi bhi waqt tabdeel kar sakta hai; order ke waqt jo qeemat confirm ho, wahi lagegi.</li>
-<li>Photos sample hain — asal dish ki presentation mukhtalif ho sakti hai.</li>
+<li>All dishes and prices are <b>samples</b>; the real website will show the restaurant's actual menu and prices.</li>
+<li>Prices are in Pakistani Rupees (PKR). The restaurant may change prices at any time; the price confirmed when you order is the price that applies.</li>
+<li>Photos are samples — the presentation of the actual dish may differ.</li>
 </ul>
-<h2>3. Order terms (sample)</h2>
+<h2>3. Ordering terms (sample)</h2>
 <ul>
-<li>Order cart se checkout ya WhatsApp ke zariye diya ja sakta hai. Sahi naam, mobile number aur poora delivery address dena lazmi hai.</li>
-<li>Delivery charges: Rs 150; Rs 1,500 ya zyada ke order par delivery free (sample). Delivery area restaurant se 5 km tak (sample).</li>
-<li>Average delivery time lagbhag 35 minute hai (sample); rush, mausam ya traffic ki wajah se der ho sakti hai.</li>
-<li>Payment: Cash on Delivery, Easypaisa ya JazzCash (sample). Ghalat number/address ki wajah se order deliver na ho to restaurant zimmedar nahi hoga.</li>
-<li>Order cancel karne ke liye jald az jald phone / WhatsApp par rabta karein (sample number: 0300-1234567).</li>
+<li>Orders can be placed through cart checkout or WhatsApp. A correct name, mobile number and complete delivery address are required.</li>
+<li>Delivery charges: Rs 150; delivery is free on orders of Rs 1,500 or more (sample). Delivery area: within 5 km of the restaurant (sample).</li>
+<li>Average delivery time is approximately 35 minutes (sample); delays may occur due to rush hours, weather or traffic.</li>
+<li>Payment: Cash on Delivery, Easypaisa or JazzCash (sample). The restaurant is not responsible if an order cannot be delivered because of an incorrect number or address.</li>
+<li>To cancel an order, please contact us by phone or WhatsApp as soon as possible (sample number: 0300-1234567).</li>
 </ul>
 <h2>4. Reservation terms (sample)</h2>
 <ul>
-<li>Table reservation date, time aur mehmanon ki tadaad ke saath ki jati hai; restaurant WhatsApp / call par confirm karega (asal website mein).</li>
-<li>Reservation time se 15 minute se zyada der ho jaye to table kisi aur guest ko diya ja sakta hai (sample policy).</li>
-<li>10+ mehmanon (event / birthday) ke liye advance booking aur custom menu pehle tay karna hoga.</li>
+<li>Table reservations are made with a date, time and number of guests; the restaurant will confirm by WhatsApp or call (on the real website).</li>
+<li>If you arrive more than 15 minutes after your reservation time, the table may be given to another guest (sample policy).</li>
+<li>For 10 or more guests (events / birthdays), advance booking and a custom menu must be arranged beforehand.</li>
 </ul>
 <h2>5. Demo data</h2>
-<p>Is demo mein orders aur reservations sirf aap ke browser mein save hote hain — asal mein koi order restaurant tak nahi jata. Tafseel <a href="privacy.html">Privacy Policy</a> mein parhein.</p>
-<h2>6. Zimmedari ki had</h2>
-<p>Khana allergy (masalan nuts, dairy) ho to order se pehle lazmi batayein. Website ki maloomat achi niyyat se di gayi hain; kisi ghalti ki surat mein restaurant se rabta karein.</p>
-<h2>7. Terms mein tabdeeli</h2>
-<p>Terms update ho to nayi tareekh is page par likh di jayegi. Aakhri update: 26 December 2026 (sample).</p>
-<p style="margin-top:1.8rem"><a class="btn" href="index.html">← Home par Wapas</a></p>
+<p>In this demo, orders and reservations are saved only in your browser — no order actually reaches the restaurant. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<h2>6. Limitation of liability</h2>
+<p>If you have a food allergy (for example, nuts or dairy), please tell us before ordering. The information on this website is provided in good faith; if you spot an error, please contact the restaurant.</p>
+<h2>7. Changes to these terms</h2>
+<p>If these terms are updated, the new date will be shown on this page. Last updated: 26 December 2026 (sample).</p>
+<p style="margin-top:1.8rem"><a class="btn" href="index.html">← Back to Home</a></p>
 </div></div></main>
 <footer><div class="wrap">
 <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms and Conditions</a></p>
 <p style="margin-top:.7rem">© <span id="year">2026</span> Zaiqa House Restaurant (Demo — sample content) · Demo website by Muhammad Ali — Web Developer</p>
 </div></footer>
-<script>document.getElementById('year').textContent=String(new Date().getFullYear());</script>
+<script>
+document.getElementById('year').textContent=String(new Date().getFullYear());
+(function(){
+ var btn=document.getElementById('themeToggle');
+ function sync(){
+  var dark=document.documentElement.dataset.theme==='dark';
+  btn.textContent=dark?'☀️':'🌙';
+  btn.setAttribute('aria-pressed',dark?'true':'false');
+  btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ }
+ btn.addEventListener('click',function(){
+  var next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  document.documentElement.dataset.theme=next;
+  try{localStorage.setItem('zaiqa_theme_v1',next)}catch(e){}
+  sync();
+ });
+ sync();
+})();
+</script>
 </body>
 </html>

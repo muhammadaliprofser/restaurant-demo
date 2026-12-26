@@ -5,6 +5,16 @@
 **Note:** All names, menu items, prices, reviews and phone numbers are sample/demo content, clearly labelled on the site. Sample number: 0300-1234567.
 **Credit:** Demo website by Muhammad Ali — Web Developer
 
+> **Note:** This demo is a static preview. The client's final website will be built on WordPress with hosting, an admin panel and a database.
+
+> **Language:** All website copy is in professional English (converted 2026-12-26). Dish names such as Chicken Karahi and Biryani are kept as standard English menu names.
+
+> **Colour palette — bold professional mix: Brown + Gold + Amber (2026-12-26):** rich deep brown base/sections `#2b170b` / `#3d2110` (deepest `#1e0f06`, warm brown `#54300f`), antique gold highlights/badges/headline accents `#d9a441` / bright gold `#efc25e` / pale gold `#f3d98b`, burnt amber primary buttons/prices `#b45309` (hover `#92400e`, deep shadow `#6b2f08`, bright amber price on dark `#f59e0b`), cream balance `#fff8ec` / `#f7ead2`. Bold but natural grading — one warm family, no neon. Solid professional buttons with clean hover, soft warm-brown glass cards, natural dark-brown photo overlays, gentle warm photo grading kept (`saturate(.92) contrast(1.02) sepia(.07)`). Muted green `#22704a` remains only as the functional WhatsApp/success colour; brick `#9e4034` only for form errors/danger actions.
+
+> **Professional features (2026-12-26):** above-the-fold hero, sticky header, responsive breakpoints (1280/1024/820/560), skeleton loading for signature dishes/menu/gallery, bento gallery grid, light/dark theme toggle saved in `localStorage` (`zaiqa_theme_v1`, shared by index/privacy/terms/404), hero parallax + tilt, fluid typography with `clamp()`, clear keyboard focus rings, WCAG AA contrast in both themes, consistent gutter/spacing tokens (`--gutter`, `--space-*`), semantic breadcrumbs on inner pages, scroll-snap rails on touch widths, designed empty states (cart/orders/reservations/no results), mega menu with the four menu categories, scroll-driven progress bar + view-timeline zoom (IntersectionObserver reveal fallback), and transparent ghost secondary buttons. No dark patterns.
+>
+> **Design rules applied:** no decorative dish badges (only the price label; category filter tabs stay because they are functional), repeated sample labels trimmed to one clear disclosure per context, no italics in the UI, one Brown+Gold+Amber design system (buttons/cards/spacing/typography), large real dish photos with readable amber prices, hero/chef-special as the biggest feature, related content grouped with consistent spacing, clear CTAs ("View Menu & Order", "Add to Cart", "Place Order"), matching gold-tile icons, stronger contrast in both themes, loading spinner states on checkout/reservation/WhatsApp submit, useful copy only, and a clean spacing/title hierarchy.
+
 ## REDESIGN 2026-12-26 — "real website" version (user ne purana design reject kiya tha)
 
 Purana design mukammal replace: ab ye ek asal premium restaurant website jaisi lagti hai —
@@ -20,7 +30,7 @@ har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Displ
   ek clear point of view (dark charcoal + amber + cream editorial), har state handled
   (empty cart/orders/reservations, no-results, inline form errors), motion jo samjhaye —
   hero parallax/tilt, animated counters, page transitions; reduced-motion fallback.
-- **Oil UI**: ek design north-star — "asli zaiqa, mehfil wala mahaul" — composition, type, colour,
+- **Oil UI**: ek design north-star — "real flavour, a warm gathering atmosphere" — composition, type, colour,
   photos sab usi taraf; jo element contribute na kare woh hata diya; restraint ke saath ek strong hero moment.
 - **UI/UX Pro Max**: design tokens (CSS variables), WCAG-friendly contrast (amber-on-dark, dark text on cream),
   44px+ touch targets, mobile-first responsive (375/768/1024/1440), ek primary CTA per viewport,
@@ -28,8 +38,8 @@ har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Displ
 - **Walk-In**: pehli screen visitor ko jagah ke andar le jaye — full-bleed real restaurant photo hero,
   layered depth (photo → gradient → glass cards), scroll par parallax; aakhir mein real action
   (menu order / table reservation / WhatsApp), sample cheezein clearly labelled.
-- **Marketing Skills** (`cro`, `copywriting`): 5-second value proposition ("Asli Zaiqa, Har Bite Mein"),
-  ek primary conversion goal (order), benefit-first copy customer ki zuban (Roman Urdu) mein,
+- **Marketing Skills** (`cro`, `copywriting`): 5-second value proposition ("Real Flavour, In Every Bite"),
+  ek primary conversion goal (order), benefit-first copy in professional English,
   trust signals (free delivery threshold, payment options, sample-labelled reviews), friction kam —
   WhatsApp order ek click, checkout sirf zaroori fields.
 - **Immersive 3D Website**: spectacle + readability dono — deepest 3D hero mein (tilt/parallax/glass),
@@ -50,7 +60,7 @@ har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Displ
 - Pages: Home / About / Menu / Gallery / Reservation (hash routing, direct link se page khulta hai).
 - Features: menu filter + live search, full cart drawer (quantity +/−, remove, clear, subtotal,
   delivery Rs 150 / Rs 1,500+ FREE, total, localStorage), WhatsApp order poori cart ke saath,
-  checkout order save + "Mere Orders", table reservation + cancel ("Meri Reservations"),
+  checkout order save + "My Orders", table reservation + cancel ("My Reservations"),
   FAQ, sample testimonials, floating WhatsApp/call (0300-1234567 sample), gallery lightbox
   (prev/next/Esc/arrow keys), cookie banner, toast notifications. `href="#"` zero — har button kaam karta hai.
 
@@ -66,7 +76,7 @@ har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Displ
 ### Pages (JS page-switching, hash routing)
 - **Home** (`#home`) — 3D hero, stats, featured dishes, why-choose-us, sample-labelled testimonials, FAQ accordion, order CTA
 - **About** (`#about`) — story, layered 3D photos, values
-- **Menu** (`#menu`) — full menu, search, category filter, add to cart, "Mere Orders" list
+- **Menu** (`#menu`) — full menu, search, category filter, add to cart, "My Orders" list
 - **Gallery** (`#gallery`) — photo grid with lightbox (prev/next/close, keyboard Esc + arrow keys)
 - **Reservation / Contact** (`#reservation`) — table booking form, my reservations, contact/hours/delivery info
 - URL hash updates on navigation, direct hash link opens that page, active nav highlighting, no dead links/buttons
@@ -75,8 +85,8 @@ har dish ki apni asal Unsplash photo, dark/amber editorial style (Playfair Displ
 - Menu category filter tabs (Desi / BBQ / Chinese / Fast Food) + live dish search with clear/reset
 - **Cart** — add from any dish card, drawer panel with quantity +/−, remove, clear; subtotal + delivery charges (Rs 150, free at Rs 1,500+) + total update live; cart saved in `localStorage` (survives page reload)
 - **WhatsApp order** — button opens `wa.me` link with the full cart (items, quantities, totals) pre-filled
-- **Checkout form** — name / Pakistani mobile / address validation with inline errors; order saved to `localStorage` and shown in the "Mere Orders" list with order ID, items, totals and status
-- **Table reservation** — validation (name, phone, date not in past, time, guests), saved to `localStorage`, listed under "Meri Reservations" with cancel option
+- **Checkout form** — name / Pakistani mobile / address validation with inline errors; order saved to `localStorage` and shown in the "My Orders" list with order ID, items, totals and status
+- **Table reservation** — validation (name, phone, date not in past, time, guests), saved to `localStorage`, listed under "My Reservations" with cancel option
 - FAQ accordion, testimonials clearly labelled "Sample Review", toast notifications
 
 ### Security & SEO
